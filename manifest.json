@@ -1,0 +1,56 @@
+{
+  "name": "Simple Biz Systems - Field & Civic Tools",
+  "short_name": "Simple Biz",
+  "description": "Subscription-free field dispatch, job bid calculator, digital work orders, and Highland Lakes civic utilities.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0d3b66",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "logo-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Job Bid Calculator",
+      "short_name": "Estimator",
+      "description": "Price trade jobs with loaded labor rates and PDF export",
+      "url": "/estimator.html",
+      "icons": [{ "src": "logo-icon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Simple Dispatch Board",
+      "short_name": "Dispatch",
+      "description": "Visual crew scheduling and route board",
+      "url": "/dispatch.html",
+      "icons": [{ "src": "logo-icon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Digital Work Orders",
+      "short_name": "Work Orders",
+      "description": "On-site client signoffs and instant PDF invoices",
+      "url": "/workorders.html",
+      "icons": [{ "src": "logo-icon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "The Kingsland Wire",
+      "short_name": "Kingsland Wire",
+      "description": "Live burn bans, lake levels, and local weather",
+      "url": "/kingslandnews.html",
+      "icons": [{ "src": "logo-icon.png", "sizes": "192x192" }]
+    }
+  ]
+}
