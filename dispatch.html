@@ -4,17 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- PRIMARY SEO TAGS -->
-<title>Simple Dispatch &amp; Visual Dispatching Board | Simple Biz Systems</title>
-<meta name="title" content="Simple Dispatch &amp; Visual Dispatching Board | Simple Biz Systems">
-<meta name="description" content="Free simple dispatch board for independent trade contractors. Visual map dispatching, crew color-coding, turn-by-turn route stops, and corridor fuel tracker across Kingsland, Marble Falls, Burnet, and Llano, TX.">
-<meta name="keywords" content="simple dispatch, dispatching board, field service dispatch software, trade dispatch board, contractor route planner, Kingsland TX contractor dispatch, Marble Falls field service map, Burnet truck dispatch board">
+<!-- PRIMARY SEO TAGS (CTR-OPTIMIZED FOR SIMPLE DISPATCH & SAME-DAY SCHEDULING) -->
+<title>Simple Dispatch Board | Free Browser Crew Scheduling (No Login or Fees) | Simple Biz Systems</title>
+<meta name="title" content="Simple Dispatch Board | Free Browser Crew Scheduling (No Login or Fees) | Simple Biz Systems">
+<meta name="description" content="Free simple dispatch board for same-day crew scheduling and visual map routing—no login, no app install, and $0 per-truck fees. Assign service stops across Kingsland, Marble Falls, Burnet, and Llano.">
+<meta name="keywords" content="simple dispatch, simple dispatch board, dispatching board, same day dispatch board, free field service dispatch software, trade dispatch board, contractor route planner, Kingsland TX contractor dispatch, Marble Falls field service map, Burnet truck dispatch board">
 <meta name="author" content="Simple Biz Systems - Jeraldo Cruz">
 <meta name="robots" content="index, follow">
 <meta name="geo.region" content="US-TX">
 <meta name="geo.placename" content="Kingsland, Texas">
 <meta name="geo.position" content="30.6638;-98.4411">
 <meta name="ICBM" content="30.6638, -98.4411">
+
+<!-- PWA & MOBILE STANDALONE APP TAGS -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d3b66">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Simple Dispatch">
 
 <link rel="canonical" href="https://www.simplebizsystems.com/dispatch.html" />
 <link rel="icon" type="image/png" href="logo-icon.png">
@@ -23,24 +31,58 @@
 <!-- OPEN GRAPH / SOCIAL -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.simplebizsystems.com/dispatch.html">
-<meta property="og:title" content="Simple Dispatch &amp; Visual Dispatching Board | Simple Biz Systems">
-<meta property="og:description" content="Subscription-free simple dispatch board and route map for trade contractors. Coordinate field crews and schedule service stops with zero per-truck fees.">
+<meta property="og:title" content="Simple Dispatch Board | Free Browser Crew Scheduling (No Login or Fees)">
+<meta property="og:description" content="Free simple dispatch board and visual route map for independent trade crews. Schedule same-day service stops with zero login or per-truck software fees.">
 <meta property="og:image" content="https://www.simplebizsystems.com/logo-icon.png">
 
-<!-- JSON-LD SOFTWARE APPLICATION SCHEMA -->
+<!-- JSON-LD SOFTWARE APPLICATION & FAQ SCHEMA -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Simple Dispatch & Dispatching Board",
-  "operatingSystem": "All modern browsers (Mobile & Desktop)",
-  "applicationCategory": "BusinessApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "description": "Subscription-free simple dispatching board with interactive Leaflet mapping, trade crew color-coding, and mobile stop assignments for independent contractors."
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Simple Dispatch Board",
+      "url": "https://www.simplebizsystems.com/dispatch.html",
+      "operatingSystem": "All modern browsers (Mobile & Desktop)",
+      "applicationCategory": "BusinessApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Free browser-based simple dispatch board with interactive Leaflet mapping, color-coded truck crews, same-day stop scheduling, and turn-by-turn directions—no login or monthly fees required."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does this simple dispatch board work without a login or monthly fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Simple Dispatch Board runs directly in your desktop or mobile browser and saves scheduled crew stops to your device's local storage. There are no accounts to create, no cloud subscriptions, and $0 per-truck monthly fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this dispatching board for same-day service calls and crew routing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enter the customer name, job site address, scope of work, and assigned truck (Truck 1, Truck 2, or Subcontractor) to immediately add the stop to your queue, pin it on the interactive map, and launch one-tap Google Maps directions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I turn a scheduled dispatch stop into a digital work order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every scheduled stop card includes a direct Create Work Order link so technicians can capture on-site touch signatures and export itemized PDF invoices upon job completion."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 
@@ -402,18 +444,18 @@
 
   <!-- TOP SUB-TICKER (STANDARDIZED) -->
   <div class="sub-ticker">
-    Simple Biz Systems &bull; Simple dispatch board and visual crew router for Highland Lakes contractors.
+    Simple Biz Systems &bull; Free browser simple dispatch board and crew router (no login or per-truck fees).
   </div>
 
   <!-- NAVIGATION (STANDARDIZED) -->
   <nav class="nav">
     <div class="nav-container">
-      <a href="index.html" class="logo">
+      <a href="https://www.simplebizsystems.com/" class="logo">
         <img src="logo-icon.png" alt="Simple Biz Systems" class="nav-brand-img">
         <span>Simple Biz Systems</span>
       </a>
       <div class="nav-links">
-        <a href="index.html">Home</a>
+        <a href="https://www.simplebizsystems.com/">Home</a>
         <a href="workorders.html">Work Orders</a>
         <a href="dispatch.html" class="active">Dispatch</a>
         <a href="estimator.html">Estimator</a>
@@ -429,8 +471,8 @@
     <!-- LEFT SIDEBAR: QUEUE & RIG DISPATCH -->
     <aside class="dispatch-sidebar">
       <div class="dispatch-sidebar-header">
-        <h1>Simple Dispatch &amp; Dispatching Board</h1>
-        <p>Coordinate crew assignments, assign service addresses, and map turn-by-turn routes across Kingsland, Marble Falls, Burnet, and Llano.</p>
+        <h1>Simple Dispatch Board &mdash; Same-Day Crew Scheduling</h1>
+        <p>Free browser-based dispatching board with no login or monthly fees. Schedule same-day stops, color-code trucks, and map routes across Kingsland, Marble Falls, Burnet, and Llano.</p>
         
         <div class="crew-bar" role="tablist">
           <button type="button" class="crew-pill active" onclick="filterCrew('all', this)">All Crews</button>
